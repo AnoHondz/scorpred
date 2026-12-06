@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:41:37.049683+00:00",
+  "generated_at": "2026-12-06T11:37:04.931380+00:00",
   "method": "chronological_60_20_20_random_forest_sigmoid",
   "dataset_sha256": "b713fa97bc8e3c189dfb6c0196f334386256fbb81fa31d366b0c00384121e07b",
   "sklearn_version": "1.8.0",
